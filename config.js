@@ -10,4 +10,4 @@ export const FIREBASE = {
 };
 // Optional: the reCAPTCHA Enterprise site key from Firebase console → App Check. Once it's set and App Check is
 // enforced for AI Logic, only this app can use the project's AI. Leave as null until then.
-export const APP_CHECK_SITE_KEY = null;
+export const APP_CHECK_SITE_KEY = "6LcfvlUuAAAAAFlkJbPDis7JeJCTjvwG9sc3yPmq";
